@@ -1,0 +1,33 @@
+# From AI-Assisted Software Engineering templates v1.4.0 (CC0 1.0).
+# Rename this file to .gitignore in the project root, then adapt it to your stack.
+
+# Agents' scratch space: temporary scripts and throwaway copies (CLAUDE.md rule 1)
+.scratch/
+
+# Logs, snapshots, notes and reports from the run (keep the folder, ignore its contents)
+outputs/*
+!outputs/.gitkeep
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+coverage/
+playwright-report/
+test-results/
+.venv/
+__pycache__/
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Protected input files: kept locally, never committed (CLAUDE.md rule 4)
+# {{PROTECTED_INPUT_PATTERNS, one per line}}
