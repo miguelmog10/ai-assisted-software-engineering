@@ -1,13 +1,15 @@
 # Playbook: Working with AI Agents
 
 **How I work with AI agents, one rule at a time**\
-*Version 1.2.0, November 2026.*
+*Version 1.4.0, December 2026.*
 
 The principles are why I cook the way I do. This playbook is the kitchen routine: what happens, in what order, every time I work with AI agents on a project. It sits on top of [PRINCIPLES.md](PRINCIPLES.md) and comes with [templates](templates/) you can copy into your own repo.
 
 Every rule here comes from a real project, and it names that project. Ideas I haven't tried yet live in [BACKLOG.md](BACKLOG.md), not here.
 
 The rules stay tool-agnostic on purpose. How a specific tool behaves (which instruction files it reads, how its plan mode works) lives in [field-notes/](field-notes/): dated observations, not rules, which can go out of date.
+
+This playbook is for working with agents one handoff at a time, with me in the loop. For long autonomous runs, where agents build a whole set of epics and I review at the end, see the [software factory](FACTORY.md). It keeps these rules, and it moves some of my approvals to the plan, a fresh reviewer and the review at the end. The factory lists each change in "How the playbook rules change in a factory run".
 
 ## How to read this playbook
 
@@ -135,11 +137,11 @@ An agent that checks its own work tends to agree with its own reasoning. A revie
 
 Example: a pair of agents per handoff. One plans with the owner and reviews. The other implements. The implementer reviews the plan before writing code, the planner reviews the changes and the report, then writes the next handoff.
 
-Source: Knowledge Automata, where Claude planned and reviewed each handoff and Copilot implemented it. Each side caught things the other missed: Copilot's plan reviews alone found six problems in Claude's handoffs before any code was written (rule 1). Whether the benefit comes from different tools or only from separate contexts is not known yet; Kitchen Books tests it with both agents in one tool. Principle: P5.
+Source: Knowledge Automata, where Claude planned and reviewed each handoff and Copilot implemented it. Each side caught things the other missed: Copilot's plan reviews alone found six problems in Claude's handoffs before any code was written (rule 1). The two factory pilot runs then tested separate contexts inside one tool: a fresh Claude reviewer, with no part in the work, sent 4 of 6 epics back in each run, with 11 blocking findings in all, each one real ([experiments](experiments/pilot-runs.md)). So separate contexts alone already help. Whether a different tool or model family catches more is still open. Principle: P5.
 
 ## Templates
 
-The [templates/](templates/) folder holds nine files to copy into your repo. They are CC0 1.0, so you can copy them without attribution.
+The [templates/](templates/) folder holds nine files to copy into your repo, plus the [run kit for the software factory](templates/factory/). They are CC0 1.0, so you can copy them without attribution.
 
 **Templates are a starting point** (should). Adapt them to your project, and keep the version line at the top so you can compare when a new version comes out. When your change works well, that's evidence worth bringing back here.
 
@@ -161,4 +163,4 @@ The paths are the ones Knowledge Automata uses. Any layout works if `AGENTS.md` 
 
 ## What comes next
 
-A recipe earns its place in the book once someone else has cooked it. The next project to use these templates from day one will show which rules hold, which need to change, and which lessons are ready to become principles. Until then, this playbook stays small and honest about where its evidence comes from.
+A recipe earns its place in the book once someone else has cooked it. The next project to use these templates from day one will show which rules hold, which need to change, and which lessons are ready to become principles. The plant app, the first full run of the software factory, is meant to be that project. Until then, this playbook stays small and honest about where its evidence comes from.

@@ -21,6 +21,6 @@ Field notes are not rules. The [playbook](../PLAYBOOK.md) says what must be true
 
 | Tool | Last checked |
 | --- | --- |
-| [Claude Code](claude-code.md) | 2026-11-01 |
+| [Claude Code](claude-code.md) | 2026-12-09 |
 
 A good margin note saves the next cook a mistake. That's all these are.
