@@ -27,7 +27,9 @@ The ideas are Miguel's. AI helps structure, polish and pressure-test them.
 
 - `PRINCIPLES.md`: the why.
 - `PLAYBOOK.md`: the what, as rules with their evidence.
-- `templates/`: files projects copy.
+- `FACTORY.md`: how a long autonomous run is organized, as rules with their evidence.
+- `templates/`: files projects copy. `templates/factory/` is the run kit for the factory.
+- `experiments/`: the record of each factory run. Pilot runs on private work keep process data only: counts, times, costs and lessons, never content from the work.
 - `field-notes/`: dated, tool-specific observations. Not rules: when a note and the tool's own docs disagree, the docs win.
 - `case-studies/`: what happened on real projects.
 - `CHANGELOG.md`: what changed in each version.
@@ -37,7 +39,7 @@ The ideas are Miguel's. AI helps structure, polish and pressure-test them.
 ## Non-negotiables
 
 - **Propose, don't impose.** Show wording changes line by line and apply only what Miguel approves. When he pastes his own wording, use it as-is.
-- **Evidence before rules.** A rule enters the playbook only after a project has used it, and names that project. Untried ideas go to `BACKLOG.md`.
+- **Evidence before rules.** A rule enters the playbook only after a project has used it, and names that project. In `FACTORY.md`, every rule carries a status that says how much evidence it has. Untried ideas go to `BACKLOG.md`.
 - **Release tags never move.** `main` and `v*` tags are protected. Any change after a release needs a new version and a `CHANGELOG.md` entry.
 - **Verify every file write.** Read the file back and compare it with what was sent. Watch for open editor buffers saving over the change.
 - **Personal work.** Describe the work as coming from personal hands-on projects on personal time.

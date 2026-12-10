@@ -2,6 +2,19 @@
 
 How the thinking in this framework evolves, recorded as it happens.
 
+## [1.4.0] - 2026-12-09
+
+**The software factory, first version.** The principles are unchanged.
+
+- `FACTORY.md`: how I run AI agents for hours, with a review at the end. Roles, a diagram of the run, and 21 rules in three phases (before, during and after the run). Each rule says how much evidence it has: tested in both pilot runs, in one, learned from a failure, published practice, or not yet tested. It also lists how the playbook rules change in a factory run, how the factory scales, and the minimum for parallel epics.
+- `experiments/`: the record of each factory run. First entry: two pilot runs on private work (November and December 2026), with process data only.
+- `templates/factory/`: the run kit from the pilot runs, generalized for any deliverable: rules, plan, run charter, pre-flight, environment file, epic file, run log, review checklist, merge guide, four agent roles with turn ceilings, settings with deny rules, and the owner's prompts and steps before and after the run. New since the pilots: a separate reviewer role, locked acceptance tests, five end states with a failure report, and a doc writer. CC0 1.0, like the other templates.
+- What a check of published practice changed in the draft: a fresh reviewer instead of the planner reviewing its own epic, acceptance tests the implementer can't edit, and stop rules the agents can't override.
+- `PLAYBOOK.md`: version 1.4.0. Points to the factory for long runs. Rule 11's source now includes the pilot runs: separate contexts inside one tool caught real problems.
+- `field-notes/claude-code.md`: checked against the pilot runs. New notes on auto mode, deny rules, subagents, the temp folder, saving logs and measuring cost on a subscription, and answers to the Kitchen Books questions.
+- `BACKLOG.md`: the plant app (experiment 3) and Knowledge Automata are next, then a parallel wave (experiment 4). Untested ideas listed, including the stability map and Epic 0. Kitchen Books is parked.
+- README and `AGENTS.md` list the new files.
+
 ## [1.3.0] - 2026-11-06
 
 **The first case study.** The principles are unchanged.
